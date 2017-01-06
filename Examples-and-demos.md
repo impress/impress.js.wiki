@@ -164,7 +164,7 @@ Just testing this awesome plugin.
 
 http://ivelina.comuv.com by Ivelina Dimitrova (ivelina.dimitrova@yahoo.com), Portfolio
 
-[jgog.in](http://www.jgog.in) Website/Portfolio of [Jenil Gogari](https://github.com/jenil27), designer from Mumbai, India
+[jgog.in](http://www.jgog.in/archive/2012) Website/Portfolio of [Jenil Gogari](https://github.com/jgog), designer from Mumbai, India
 
 [processing.js/inspire.js demo](http://bar.utoronto.ca/~jwaese/zoom/zoomBrowserTest.html#/m) An inspire.js page with a different processing.js sketch at each step by Jamie Waese
 
