@@ -59,6 +59,8 @@ Yet another FOSS WYSIWYG fully client-side editor for both impress.js and bespok
 
 [decktape](https://github.com/astefanutti/decktape): PDF exporter for HTML presentations that supports impress.js.
 
+[**React-impressJS**](https://github.com/GeorgioWan/react-impressjs): Pure react Component of impress.js. [![NPM install](https://nodei.co/npm/react-impressjs.png)](https://www.npmjs.com/package/react-impressjs)
+
 ## Presentations
 
 Demos and real world presentations by [henrikingo](http://github.com/henrikingo) ([@h_ingo](http://twitter.com/h_ingo) on Twitter):
