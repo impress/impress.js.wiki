@@ -160,7 +160,7 @@ Just testing this awesome plugin.
 
 ## Websites and portfolios
 
-[Sevensoft.com](http://sevensoft.com) by [Ryan D. Marshall](https://www.linkedin.com/in/ryandouglasmarshall/).  Profile site for a company based in Seattle.  For modern browsers, content is displayed in 3 dimensions around the a standing image of the author.   Camera angles move from above, behind and around the author.   For browsers with only 2D support the content is presented as a 'wall' around the author.
+[Sevensoft.com](http://sevensoft.com) by [Ryan D. Marshall](https://www.linkedin.com/in/ryandouglasmarshall/).  Profile site for a company based in Seattle.  For modern browsers, content is displayed in all 3 dimensions in relation to a standing image of the author.   Camera angles move from above, behind and geometrically around the author.   For browsers with only 2D support, the content is presented as a 'wall' around the author.
 
 [SoheilShiri.ir](http://soheilshiri.ir) by [@SoheilShiri](https://github.com/soheilshiri)
 
