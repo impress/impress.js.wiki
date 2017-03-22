@@ -14,3 +14,7 @@
 ## Books
 
 * [Building impressive presentations with impress.js](http://www.packtpub.com/building-impressive-presentations-with-impressjs/book) book by Rakhitha Nimesh Ratnayake
+
+
+## Impress.js with React.js
+* [**React-impressJS** - pure React Component of impress.js](https://github.com/GeorgioWan/react-impressjs)
