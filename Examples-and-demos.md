@@ -6,7 +6,7 @@
 
 **Those are the most usable authoring tools right now.** More on the [authoring tool issue](https://github.com/bartaz/impress.js/issues/5).
 
-[Orbitale.io EasyImpress](https://github.com/Orbitale/EasyImpress): Free Symfony 3 small application that allows to create Impress.js presentations based on a simple `yml` file.
+[Orbitale.io EasyImpress](https://github.com/Orbitale/EasyImpress): Free Symfony 3 small application that allows to create Impress.js presentations based on a simple `yml` file.<br>
 [Orbitale.io EasyImpressBundle](https://github.com/Orbitale/EasyImpressBundle), the Symfony bundle that is used by EasyImpress above, could be integrated in any existing Symfony3 application.
 
 [Strut](http://strut.io/) ([source](https://github.com/tantaman/Strut)): Clean extendable code base, fully client-side.
