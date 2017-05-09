@@ -10,6 +10,7 @@
 * [How To Use Impress.js](http://www.cubewebsites.com/blog/guides/how-to-use-impress-js/)
 * [Impress With Impress](http://www.andismith.com/blog/2012/01/impress-with-impress/)
 * [Creating a simple classic slideshow with Impress.js](https://henrikingo.github.io/impress.js/examples/classic-slides/) ([source](https://github.com/henrikingo/impress.js/tree/myfork/examples/classic-slides))
+* [Impress Tutorial - Interactive Screencast](https://scrimba.com/casts/cast-1979)
 
 ## Books
 
