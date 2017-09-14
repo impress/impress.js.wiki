@@ -61,6 +61,8 @@ Yet another FOSS WYSIWYG fully client-side editor for both impress.js and bespok
 
 [**React-impressJS**](https://github.com/GeorgioWan/react-impressjs): Pure react Component of impress.js. [![NPM install](https://nodei.co/npm/react-impressjs.png)](https://www.npmjs.com/package/react-impressjs)
 
+[impressPlayer](https://github.com/matejmosko/impressPlayer/releases): Standalone impress.js player with console (similar to libreoffice impress's one). You can load .html files, .md files (markpress version) or .zip files (single archive presentation with style.css, impress.md, images and videos).
+
 ## Presentations
 
 Demos and real world presentations by [henrikingo](http://github.com/henrikingo) ([@h_ingo](http://twitter.com/h_ingo) on Twitter):
