@@ -13,7 +13,7 @@
 
 [Slide Show(S9)](http://slideshow-s9.github.io) with impress.js Template Pack ([source](https://github.com/slideshow-s9/slideshow-impress.js)): Lets you write your impress.js slides in Markdown or Textile. Uses the Slide Show (S9) Ruby gem to generate your deck.
 
-[hovercraft!](http://regebro.github.io/hovercraft) ([source](https://github.com/regebro/hovercraft)): Lets you write your impress.js slides in rst (reStructuredText). Very good positioning and transformation support. It even provides a presenter console with a preview of the next slide, a timer and notes which are fetched directly from the slides sources.
+[hovercraft!](http://regebro.github.io/hovercraft) ([source](https://github.com/regebro/hovercraft)): Lets you write your impress.js slides in rst (reStructuredText). Very good positioning and transformation support. It even provides a presenter console with a preview of the next slide, a timer and notes which are fetched directly from the slides sources. [Hovercraft Demo](http://regebro.github.io/hovercraft/#/step-1)
 
 [Circular Slides Generator](http://wmh.github.io/circular-slides-generator/):
 Generates circular slides for impress.js presentations.
