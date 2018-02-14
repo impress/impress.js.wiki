@@ -234,7 +234,7 @@ http://ivelina.comuv.com by Ivelina Dimitrova (ivelina.dimitrova@yahoo.com), Por
 
 [Tomorrow Interactive](http://tointeractive.ro/) - a webdesign company based in Bucharest
  
-[Narangi Web](http://www.narangi.it) - a new and creative web agency based in Italy - Sicily
+<del>[Narangi Web](http://www.narangi.it) - a new and creative web agency based in Italy - Sicily</del>
 
 <del>[Great Wall of Tees](http://zovi.com/wall-t) - innovative use of impress to render a 3D art gallery for  fashion e-commerce site zovi.com</del>
 
