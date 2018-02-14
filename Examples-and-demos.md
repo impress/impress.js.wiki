@@ -238,7 +238,7 @@ http://ivelina.comuv.com by Ivelina Dimitrova (ivelina.dimitrova@yahoo.com), Por
 
 <del>[Great Wall of Tees](http://zovi.com/wall-t) - innovative use of impress to render a 3D art gallery for  fashion e-commerce site zovi.com</del>
 
-[Mistakopedia](http://mistakopedia.com) - seek knowledge explore/create/share search mindmaps. dynamic search page created with impress.js
+<del>[Mistakopedia](http://mistakopedia.com) - seek knowledge explore/create/share search mindmaps. dynamic search page created with impress.js</del>
 
 [Technical Skill Representation] (http://mohdaslam.com/arpit/#/bored) by [@Arpit](http://www.linkedin.com/in/arpitchoudhary90)
 
