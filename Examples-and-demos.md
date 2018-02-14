@@ -232,7 +232,7 @@ http://ivelina.comuv.com by Ivelina Dimitrova (ivelina.dimitrova@yahoo.com), Por
 
 <del>[WAMR Web Studio Overview](http://whenaldimetratna.com/impress) - Overview about Products and Services of [WAMR Web Studio](http://whenaldimetratna.com)</del>
 
-[Tomorrow Interactive](http://tointeractive.ro/) - a webdesign company based in Bucharest
+<del>[Tomorrow Interactive](http://tointeractive.ro/) - a webdesign company based in Bucharest</del>
  
 <del>[Narangi Web](http://www.narangi.it) - a new and creative web agency based in Italy - Sicily</del>
 
