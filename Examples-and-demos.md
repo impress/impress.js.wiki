@@ -224,7 +224,7 @@ http://ivelina.comuv.com by Ivelina Dimitrova (ivelina.dimitrova@yahoo.com), Por
 
 [5 Voies de Recherche](http://5voiesderecherche.com/) - information about breast cancer by [ARC Fondation](http://www.arc-cancer.net)
 
-[Sibal fArts Presents](http://sibal.desipirates.in) Satire site by [Vidyut](http://aamjanata.com), about an Indian Minister who has been leading legislation eroding internet rights - free speech and privacy in India. Combines with other javascript and tools.
+<del>[Sibal fArts Presents](http://sibal.desipirates.in) Satire site by [Vidyut](http://aamjanata.com), about an Indian Minister who has been leading legislation eroding internet rights - free speech and privacy in India. Combines with other javascript and tools.</del>
 
 [Resume of russian programmer](http://www.antonoff.info/resume/)
 
