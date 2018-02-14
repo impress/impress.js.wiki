@@ -248,7 +248,7 @@ http://ivelina.comuv.com by Ivelina Dimitrova (ivelina.dimitrova@yahoo.com), Por
 
 <del>[SteamPrez](http://www.steamprez.com) - automatically create dynamic presentations using your Steam profile information</del>
 
-[Hiram E. Perez website] (http://hiramperez.net) by [@driverInside](http://twitter.com/driverInside)
+<del>[Hiram E. Perez website] (http://hiramperez.net) by [@driverInside](http://twitter.com/driverInside)</del>
 
 [Nishant Neeraj's website](http://naishe.in) by [@naishe](http://twitter.com/naishe)
 
