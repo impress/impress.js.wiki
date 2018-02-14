@@ -246,7 +246,7 @@ http://ivelina.comuv.com by Ivelina Dimitrova (ivelina.dimitrova@yahoo.com), Por
 
 [howard roark laughed] (http://howardroarklaughed.org) -  company website with using mouse scroll
 
-[SteamPrez](http://www.steamprez.com) - automatically create dynamic presentations using your Steam profile information 
+<del>[SteamPrez](http://www.steamprez.com) - automatically create dynamic presentations using your Steam profile information</del>
 
 [Hiram E. Perez website] (http://hiramperez.net) by [@driverInside](http://twitter.com/driverInside)
 
