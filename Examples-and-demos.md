@@ -230,7 +230,7 @@ http://ivelina.comuv.com by Ivelina Dimitrova (ivelina.dimitrova@yahoo.com), Por
 
 [Feel free to fork my resume (include printable CSS)](http://github.com/jul/cv) viewable here http://jul.github.com/cv
 
-[WAMR Web Studio Overview](http://whenaldimetratna.com/impress) - Overview about Products and Services of [WAMR Web Studio](http://whenaldimetratna.com)
+<del>[WAMR Web Studio Overview](http://whenaldimetratna.com/impress) - Overview about Products and Services of [WAMR Web Studio](http://whenaldimetratna.com)</del>
 
 [Tomorrow Interactive](http://tointeractive.ro/) - a webdesign company based in Bucharest
  
