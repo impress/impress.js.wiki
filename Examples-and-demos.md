@@ -42,6 +42,12 @@ A WYSIWYG Editor to create slides in impress.js, this editor create by React and
 [ShowPreper](https://showpreper.herokuapp.com/):
 Yet another FOSS WYSIWYG fully client-side editor for both impress.js and bespoke.js - inspired by Strut. [Source code](https://abbr.github.io/ShowPreper/).
 
+[Impressionist](https://github.com/henrikingo/impressionist)
+A new editor created by the current impress.js maintainer. It's very much in development, but recently reached a state where you can actually save what you're doing.
+* 3D WYSIWYG editor
+* Based on [Electron](http://electron.atom.io/) and [TinyMCE](http://tinymce.com/), this editor runs on your workstation, not as a web service.
+* Uses and extends impress.js itself to make presentations editable
+
 ## Other Tools & Plugins
 [react-impress](https://github.com/Qti3e/react-impress): Rewrite Impress.js presentation framework for React & JSX
 
