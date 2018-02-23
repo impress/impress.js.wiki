@@ -48,6 +48,9 @@ A new editor created by the current impress.js maintainer. It's very much in dev
 * Based on [Electron](http://electron.atom.io/) and [TinyMCE](http://tinymce.com/), this editor runs on your workstation, not as a web service.
 * Uses and extends impress.js itself to make presentations editable
 
+[Prezent3D](https://www.prezent3d.com)
+* A commercial and web based presentation creator, obviously based on impress.js 0.6 or so.
+
 ## Other Tools & Plugins
 [react-impress](https://github.com/Qti3e/react-impress): Rewrite Impress.js presentation framework for React & JSX
 
