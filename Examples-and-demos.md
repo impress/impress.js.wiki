@@ -172,6 +172,8 @@ Just testing this awesome plugin.
 
 [Network Science - in 5 minutes](https://pboueke.github.io/presentations/ns/5min.html#/Title) by [@pboueke](https://pboueke.github.io/b/)
 
+[¯\\_(ツ)_/¯](https://pboueke.github.io/presentations/misc/shrug.html) by [@pboueke](https://pboueke.github.io/b/)
+
 ## Websites and portfolios
 
 [Sevensoft.com](http://sevensoft.com) by [Ryan D. Marshall](https://www.linkedin.com/in/ryandouglasmarshall/).  Profile site for a company based in Seattle.  For modern browsers, content is displayed in all 3 dimensions in relation to a standing image of the author.   Camera angles move from above, behind and geometrically around the author.   For browsers with only 2D support, the content is presented as a 'wall' around the author.
