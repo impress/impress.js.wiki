@@ -236,8 +236,6 @@ http://ivelina.comuv.com by Ivelina Dimitrova (ivelina.dimitrova@yahoo.com), Por
 
 <del>[Sibal fArts Presents](http://sibal.desipirates.in) Satire site by [Vidyut](http://aamjanata.com), about an Indian Minister who has been leading legislation eroding internet rights - free speech and privacy in India. Combines with other javascript and tools.</del>
 
-[Resume of russian programmer](http://www.antonoff.info/resume/)
-
 [Feel free to fork my resume (include printable CSS)](http://github.com/jul/cv) viewable here http://jul.github.com/cv
 
 <del>[WAMR Web Studio Overview](http://whenaldimetratna.com/impress) - Overview about Products and Services of [WAMR Web Studio](http://whenaldimetratna.com)</del>
