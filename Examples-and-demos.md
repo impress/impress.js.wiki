@@ -277,5 +277,7 @@ A short presentation to design team
 
 [CSS basics for .net developers] (http://db.tt/aB6hb2h7) by Jivan Shrestha(http://jivanshr.com.np)
 
+[kirlent_sphinx](https://gitlab.com/tekir/kirlent_sphinx) is a Sphinx theme for generating impress.js presentations from Sphinx sources. It can also generate a revealjs presentation from the same document which can then be converted to pdf using decktape. [A tutorial on CSS (in Turkish)](https://kendinicinkodla.org/kutuphane/onyuz-gelistirme/sunum/css.html) is a lecture-oriented presentation which has a classic linear structure with some zooms. [The sources](https://gitlab.com/kendinicinkodla/atolye-onyuz-sunum/blob/master/source/css.rst) display most of the abilities of kirlent_sphinx.
+
 If you have used impress.js in your presentation (or website) and would like to have it listed here,
 feel free to edit this page.
