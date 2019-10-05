@@ -18,7 +18,7 @@
 [Circular Slides Generator](http://wmh.github.io/circular-slides-generator/):
 Generates circular slides for impress.js presentations.
 
-[Graph / Tree Slide Generator](http://4quant.github.io/shiny-impress.js):
+[Graph / Tree Slide Generator](http://4quantoss.github.io/shiny-impress.js/):
 Uses the igraph library in R to generate optimally positioned graphs from given connectivities and generates a presentation from these results.
 
 [Beethoven](https://github.com/rohitshetty00/beethoven-melody):
