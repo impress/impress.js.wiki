@@ -50,6 +50,14 @@ A new editor created by the current impress.js maintainer. It's very much in dev
 
 [Prezent3D](https://www.prezent3d.com): A commercial and web based presentation creator, obviously based on impress.js 0.6 or so.
 
+[Gossip](https://pearmini.github.io/gossip/)([source](https://github.com/pearmini/gossip)): An online user interface inspired by impress.js to efficiently author and delivery awesome and informative presentation.
+
+* A readable outline to easily organize your slides.
+* A new layout method based on flexbox to quickly place visual elements for each slides.
+* A variable system to change styles really fast.
+* Use word cloud algorithm to place each slides automatically.
+* Apply switch animation automatically depend on the relationship between two slides before and after.
+
 ## Other Tools & Plugins
 [react-impress](https://github.com/Qti3e/react-impress): Rewrite Impress.js presentation framework for React & JSX
 
