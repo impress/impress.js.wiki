@@ -191,6 +191,8 @@ Just testing this awesome plugin.
 
 [Spójna wiedza o klientach generatorem korzyści](http://bi.mierzej.com/#/Overview) a 3D presentation by [Krzysztof Mierzejewski](https://github.com/mierzejk)
 
+[Decentralized authentication — Raku dev room at FOSDEM22](https://pheix.org/embedded/page/decentralized-authentication#/overview) by [pheix](https://gitlab.com/pheix)
+
 ## Websites and portfolios
 
 [Sevensoft.com](http://sevensoft.com) by [Ryan D. Marshall](https://www.linkedin.com/in/ryandouglasmarshall/).  Profile site for a company based in Seattle.  For modern browsers, content is displayed in all 3 dimensions in relation to a standing image of the author.   Camera angles move from above, behind and geometrically around the author.   For browsers with only 2D support, the content is presented as a 'wall' around the author.
