@@ -2,11 +2,11 @@ According to approval of all the members in the  group,  we had a meeting on 14/
 
 ### **PLANNING MEETING AGENDA:**
 On mutual agreement the entire project-work  was divided amongst the five members. They are was follows:
-01.	Team-Member-(Abrar): He was given the responsibility to create the HOME page of the hall management system website including the functionality of applying for a seat.
-02.	Team-Member-(Nushrat): She was given the responsibility to create the ROOMS page of the hall management system website including the functionality of checking availability of desired seat.
-03.	Team-Member-(Rifat): He was given the responsibility of adding additional facilities in the page of rooms of the hall management system including the scroll up button.
-04.	Team-Member-(Mohotina): She was given the responsibility of  creating the CONTACTS US page of the hall management system.
-05.	Team-Member-(Mehedi): He was given the responsibility of  creating selecting/ collecting photos for our webpages, editing them in photoshop,writing texts. 
+Meeting 01.	Team-Member-(Abrar): He was given the responsibility to create the HOME page of the hall management system website including the functionality of applying for a seat.
+Meeting 02.	Team-Member-(Nushrat): She was given the responsibility to create the ROOMS page of the hall management system website including the functionality of checking availability of desired seat.
+Meeting 03.	Team-Member-(Rifat): He was given the responsibility of adding additional facilities in the page of rooms of the hall management system including the scroll up button.
+Meeting 04.	Team-Member-(Mohotina): She was given the responsibility of  creating the CONTACTS US page of the hall management system.
+Meeting 05.	Team-Member-(Mehedi): He was given the responsibility of  creating selecting/ collecting photos for our webpages, editing them in photoshop,writing texts. 
 
 
 
