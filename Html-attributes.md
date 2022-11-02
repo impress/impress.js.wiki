@@ -1,1 +1,0 @@
-See [DOCUMENTATION.md](https://github.com/impress/impress.js/blob/master/DOCUMENTATION.md) and [Plugins README](https://github.com/impress/impress.js/blob/master/src/plugins/README.md) for up to date documentation on HTML and Javascript API
