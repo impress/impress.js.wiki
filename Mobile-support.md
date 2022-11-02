@@ -1,1 +1,0 @@
-Any restrictions related to mobile devices were removed as of 1.0.0-beta1 release. Some plugins, such as `mobile` and `touch` especially cater to mobile devices.
